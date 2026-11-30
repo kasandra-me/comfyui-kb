@@ -2586,3 +2586,4 @@ _Last updated: 2025-08-12_
 - 2026-11-28T12:15:53+00:00: v1.61.11 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.11 __auto-added__
 - 2026-11-29T01:45:08+00:00: Fix some exif rotations not working when loading images. (#18045) - https://github.com/Comfy-Org/ComfyUI/commit/026ed501e0acf92f3066cfe5075ca3b85629e31e __auto-added__
 - 2026-11-29T14:49:48+00:00: [Partner Nodes] fix(image): decode result images with less memory (#1… - https://github.com/Comfy-Org/ComfyUI/commit/892d255e7ad412fb318edad0a06b4e7b667f9ccc __auto-added__
+- 2026-11-29T21:31:01+00:00: Update recommended python versions. (#18052) - https://github.com/Comfy-Org/ComfyUI/commit/77a66bf383752e8de414fded865bbe72d27e7e7f __auto-added__
