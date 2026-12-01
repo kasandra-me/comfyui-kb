@@ -2588,3 +2588,6 @@ _Last updated: 2025-08-12_
 - 2026-11-29T14:49:48+00:00: [Partner Nodes] fix(image): decode result images with less memory (#1… - https://github.com/Comfy-Org/ComfyUI/commit/892d255e7ad412fb318edad0a06b4e7b667f9ccc __auto-added__
 - 2026-11-29T21:31:01+00:00: Update recommended python versions. (#18052) - https://github.com/Comfy-Org/ComfyUI/commit/77a66bf383752e8de414fded865bbe72d27e7e7f __auto-added__
 - 2026-11-30T22:33:08+00:00: Add wavelet method to Transfer Color (#18073) - https://github.com/Comfy-Org/ComfyUI/commit/d9e719ead762b978bab04d22b25b089e5ba03dbb __auto-added__
+- 2026-12-01T06:23:26+00:00: background_removal: match BiRefNet's training normalization and resol… - https://github.com/Comfy-Org/ComfyUI/commit/3b9177116cf537d4b31b5d09662743767dc60fa6 __auto-added__
+- 2026-12-01T02:36:11+00:00: v0.47.0 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0 __auto-added__
+- 2026-12-01T01:49:14+00:00: v1.59.16 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.59.16 __auto-added__
