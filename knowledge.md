@@ -2595,3 +2595,5 @@ _Last updated: 2025-08-12_
 - 2026-12-02T00:58:11+00:00: v0.47.1 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1 __auto-added__
 - 2026-12-01T20:43:54+00:00: v1.60.3 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.60.3 __auto-added__
 - 2026-12-01T21:30:15+00:00: The little things that shipped in November - https://blog.comfy.org/p/the-little-things-that-shipped-in-8a1 __auto-added__
+- 2026-12-03T05:14:16+00:00: Fix potential regression with previous commit. (#18137) - https://github.com/Comfy-Org/ComfyUI/commit/9e7bef501473f86a55fa6a2a6b8eb651e0f1ceac __auto-added__
+- 2026-12-02T23:03:12+00:00: v1.59.18 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.59.18 __auto-added__
