@@ -2600,3 +2600,4 @@ _Last updated: 2025-08-12_
 - 2026-12-04T04:30:30+00:00: Stop reporting lazy nodes as running while they wait for inputs (#18160) - https://github.com/Comfy-Org/ComfyUI/commit/46cae1dcdc9aa948ab48af9a894005fb48956f70 __auto-added__
 - 2026-12-04T01:28:51+00:00: v0.47.2 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.2 __auto-added__
 - 2026-12-04T01:26:50+00:00: v1.61.13 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.13 __auto-added__
+- 2026-12-04T15:12:17+00:00: [Partner Nodes] fix(client): say rate limit, not outage, when connect… - https://github.com/Comfy-Org/ComfyUI/commit/d57b9d0ab8a695304490d90afdad026af1cabfe1 __auto-added__
