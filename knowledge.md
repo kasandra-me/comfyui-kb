@@ -2606,3 +2606,4 @@ _Last updated: 2025-08-12_
 - 2026-12-05T01:17:39+00:00: Update workflow templates to v0.11.126 (#18176) - https://github.com/Comfy-Org/ComfyUI/commit/d88d77de7186d9e088b3724a316e17d0ee861180 __auto-added__
 - 2026-12-05T01:53:05+00:00: v0.47.3 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3 __auto-added__
 - 2026-12-05T00:45:13+00:00: v1.61.14 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.14 __auto-added__
+- 2026-12-05T07:53:52+00:00: Make the ImageSharpen node work with masks. (#18203) - https://github.com/Comfy-Org/ComfyUI/commit/8c0b9b2e2c908dc4c708eae46b65b08ee90a9d6a __auto-added__
