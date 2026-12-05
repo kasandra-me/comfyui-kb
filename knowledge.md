@@ -2603,3 +2603,6 @@ _Last updated: 2025-08-12_
 - 2026-12-04T15:12:17+00:00: [Partner Nodes] fix(client): say rate limit, not outage, when connect… - https://github.com/Comfy-Org/ComfyUI/commit/d57b9d0ab8a695304490d90afdad026af1cabfe1 __auto-added__
 - 2026-12-04T22:11:01+00:00: [Partner Nodes] fix: show comfy-api's message for a workspace budget … - https://github.com/Comfy-Org/ComfyUI/commit/8e469e74bf27b7eadf24706f63aea63c13714d3f __auto-added__
 - 2026-12-04T16:35:14+00:00: Comfy Agent is now available in Desktop - https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop __auto-added__
+- 2026-12-05T01:17:39+00:00: Update workflow templates to v0.11.126 (#18176) - https://github.com/Comfy-Org/ComfyUI/commit/d88d77de7186d9e088b3724a316e17d0ee861180 __auto-added__
+- 2026-12-05T01:53:05+00:00: v0.47.3 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3 __auto-added__
+- 2026-12-05T00:45:13+00:00: v1.61.14 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.14 __auto-added__
