@@ -2610,3 +2610,4 @@ _Last updated: 2025-08-12_
 - 2026-12-05T15:09:04+00:00: [Partner Nodes] feat(Bria): move Bria nodes to Comfy Router (#18236) - https://github.com/Comfy-Org/ComfyUI/commit/5df1b045e7283696b4e1072792fd84e5a5e2e16a __auto-added__
 - 2026-12-06T02:32:59+00:00: Slice reference video in minimax context windows (CORE-761) (#17989) - https://github.com/Comfy-Org/ComfyUI/commit/6905872e3ed901affca0b4939dc1fafcfadb2800 __auto-added__
 - 2026-12-06T09:20:01+00:00: [Partner Nodes] feat(Viggle): add Remake node (#18129) - https://github.com/Comfy-Org/ComfyUI/commit/738cdaa347236403a112d06f4cd66cab2d19ae61 __auto-added__
+- 2026-12-06T13:09:13+00:00: [Partner Nodes] feat(Meshy): add meshy-7.5 model option (#18251) - https://github.com/Comfy-Org/ComfyUI/commit/237920dcce5b5c100e91789f9058c486ceeb60cc __auto-added__
