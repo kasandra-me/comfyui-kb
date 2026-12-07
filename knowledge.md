@@ -2612,3 +2612,6 @@ _Last updated: 2025-08-12_
 - 2026-12-06T09:20:01+00:00: [Partner Nodes] feat(Viggle): add Remake node (#18129) - https://github.com/Comfy-Org/ComfyUI/commit/738cdaa347236403a112d06f4cd66cab2d19ae61 __auto-added__
 - 2026-12-06T13:09:13+00:00: [Partner Nodes] feat(Meshy): add meshy-7.5 model option (#18251) - https://github.com/Comfy-Org/ComfyUI/commit/237920dcce5b5c100e91789f9058c486ceeb60cc __auto-added__
 - 2026-12-07T02:33:43+00:00: v1.61.15 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.15 __auto-added__
+- 2026-12-07T20:31:33+00:00: Update workflow templates to v0.11.127 (#18275) - https://github.com/Comfy-Org/ComfyUI/commit/43fe2cb065644a654adbefc5d06f60b0cf098b73 __auto-added__
+- 2026-12-07T21:26:18+00:00: v0.47.4 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4 __auto-added__
+- 2026-12-07T16:47:58+00:00: v1.61.16 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.16 __auto-added__
