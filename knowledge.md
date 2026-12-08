@@ -2616,3 +2616,6 @@ _Last updated: 2025-08-12_
 - 2026-12-07T21:26:18+00:00: v0.47.4 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4 __auto-added__
 - 2026-12-07T16:47:58+00:00: v1.61.16 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.16 __auto-added__
 - 2026-12-08T06:33:09+00:00: Multiple Concurrent Workflows - Part 1 (#17488) - https://github.com/Comfy-Org/ComfyUI/commit/17fc6fe5ec80e4ef1267950ddc6cf1cf97a08e9b __auto-added__
+- 2026-12-08T18:32:03+00:00: Fix missing workflow_id on end status. (#18290) - https://github.com/Comfy-Org/ComfyUI/commit/58273d2439ecefee61d35f13da213f08113678e8 __auto-added__
+- 2026-12-08T18:29:54+00:00: v0.47.5 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5 __auto-added__
+- 2026-12-08T17:49:25+00:00: v1.61.17 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.17 __auto-added__
