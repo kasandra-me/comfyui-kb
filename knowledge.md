@@ -2615,3 +2615,4 @@ _Last updated: 2025-08-12_
 - 2026-12-07T20:31:33+00:00: Update workflow templates to v0.11.127 (#18275) - https://github.com/Comfy-Org/ComfyUI/commit/43fe2cb065644a654adbefc5d06f60b0cf098b73 __auto-added__
 - 2026-12-07T21:26:18+00:00: v0.47.4 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.4 __auto-added__
 - 2026-12-07T16:47:58+00:00: v1.61.16 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.16 __auto-added__
+- 2026-12-08T06:33:09+00:00: Multiple Concurrent Workflows - Part 1 (#17488) - https://github.com/Comfy-Org/ComfyUI/commit/17fc6fe5ec80e4ef1267950ddc6cf1cf97a08e9b __auto-added__
