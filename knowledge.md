@@ -2620,3 +2620,5 @@ _Last updated: 2025-08-12_
 - 2026-12-08T18:29:54+00:00: v0.47.5 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5 __auto-added__
 - 2026-12-08T17:49:25+00:00: v1.61.17 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.17 __auto-added__
 - 2026-12-09T04:38:57+00:00: Let spark attention work on AMD. (#18308) - https://github.com/Comfy-Org/ComfyUI/commit/f45d1ff5174be3a5afe6fa5e4921434438075069 __auto-added__
+- 2026-12-09T18:02:21+00:00: ComfyUI v0.48.0 - https://github.com/Comfy-Org/ComfyUI/commit/96489a738aa2b10cf8505d63348543d5d9e0595a __auto-added__
+- 2026-12-09T18:02:21+00:00: v0.48.0 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0 __auto-added__
