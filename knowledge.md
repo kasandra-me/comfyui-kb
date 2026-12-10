@@ -2622,3 +2622,6 @@ _Last updated: 2025-08-12_
 - 2026-12-09T04:38:57+00:00: Let spark attention work on AMD. (#18308) - https://github.com/Comfy-Org/ComfyUI/commit/f45d1ff5174be3a5afe6fa5e4921434438075069 __auto-added__
 - 2026-12-09T18:02:21+00:00: ComfyUI v0.48.0 - https://github.com/Comfy-Org/ComfyUI/commit/96489a738aa2b10cf8505d63348543d5d9e0595a __auto-added__
 - 2026-12-09T18:02:21+00:00: v0.48.0 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0 __auto-added__
+- 2026-12-10T05:13:04+00:00: Bump comfyui-frontend-package to 1.61.17 (#18239) - https://github.com/Comfy-Org/ComfyUI/commit/fdeffc249c0d2758f3c10c9f999294f40a6e20dc __auto-added__
+- 2026-12-10T05:39:01+00:00: v0.48.1 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.1 __auto-added__
+- 2026-12-10T06:10:18+00:00: ci-container/v0.0.29 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/ci-container%2Fv0.0.29 __auto-added__
