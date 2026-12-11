@@ -2628,3 +2628,4 @@ _Last updated: 2025-08-12_
 - 2026-12-11T00:25:25+00:00: Fix regression with PH3 image. (#18368) - https://github.com/Comfy-Org/ComfyUI/commit/9e5ee761936faf42fea4fe90de5021e26c26caba __auto-added__
 - 2026-12-10T21:24:53+00:00: v0.48.2 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2 __auto-added__
 - 2026-12-10T09:02:14+00:00: v1.62.1 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.1 __auto-added__
+- 🔥 2026-12-11T02:09:43+00:00: Add CUDA  graphs for LTXAV, Qwen Image 2.1 and Krea2 (CORE-650) (#17964) - https://github.com/Comfy-Org/ComfyUI/commit/c21722a1c0b596629d055ac5f55490f42859ecdb __priority-auto-added__
