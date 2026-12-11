@@ -2625,3 +2625,6 @@ _Last updated: 2025-08-12_
 - 2026-12-10T05:13:04+00:00: Bump comfyui-frontend-package to 1.61.17 (#18239) - https://github.com/Comfy-Org/ComfyUI/commit/fdeffc249c0d2758f3c10c9f999294f40a6e20dc __auto-added__
 - 2026-12-10T05:39:01+00:00: v0.48.1 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.1 __auto-added__
 - 2026-12-10T06:10:18+00:00: ci-container/v0.0.29 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/ci-container%2Fv0.0.29 __auto-added__
+- 2026-12-11T00:25:25+00:00: Fix regression with PH3 image. (#18368) - https://github.com/Comfy-Org/ComfyUI/commit/9e5ee761936faf42fea4fe90de5021e26c26caba __auto-added__
+- 2026-12-10T21:24:53+00:00: v0.48.2 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2 __auto-added__
+- 2026-12-10T09:02:14+00:00: v1.62.1 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.1 __auto-added__
