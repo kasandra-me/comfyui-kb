@@ -2629,3 +2629,5 @@ _Last updated: 2025-08-12_
 - 2026-12-10T21:24:53+00:00: v0.48.2 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2 __auto-added__
 - 2026-12-10T09:02:14+00:00: v1.62.1 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.1 __auto-added__
 - 🔥 2026-12-11T02:09:43+00:00: Add CUDA  graphs for LTXAV, Qwen Image 2.1 and Krea2 (CORE-650) (#17964) - https://github.com/Comfy-Org/ComfyUI/commit/c21722a1c0b596629d055ac5f55490f42859ecdb __priority-auto-added__
+- 2026-12-11T19:36:45+00:00: Increase loop_depth maximum from 3 to 20 in ace music nodes. (#18386) - https://github.com/Comfy-Org/ComfyUI/commit/35415aed11de69d5aee991790e29648e3dabfacd __auto-added__
+- 2026-12-11T18:27:05+00:00: v1.61.19 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.19 __auto-added__
