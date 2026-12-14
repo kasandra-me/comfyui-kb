@@ -2635,3 +2635,5 @@ _Last updated: 2025-08-12_
 - 2026-12-13T01:04:01+00:00: Avoid useless weight dequantization in some cases. (#18415) - https://github.com/Comfy-Org/ComfyUI/commit/6fe8a34635f29664a0e2b12cc135c4426fe24dda __auto-added__
 - 2026-12-13T07:38:06+00:00: v1.61.20 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.61.20 __auto-added__
 - 2026-12-13T21:06:18+00:00: Fix comfy kitchen attention crash on ace music model. (#18428) - https://github.com/Comfy-Org/ComfyUI/commit/e9046258e6b3b08f4b22e7b1cd6c99dca31b6d69 __auto-added__
+- 2026-12-14T12:36:14+00:00: Update embedded docs to v0.5.20 (#18443) - https://github.com/Comfy-Org/ComfyUI/commit/893424f101fb7ad328aa286b6ac5a57630a5fd5b __auto-added__
+- 2026-12-14T02:19:24+00:00: v1.62.2 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.2 __auto-added__
