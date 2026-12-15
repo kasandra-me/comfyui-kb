@@ -2637,3 +2637,6 @@ _Last updated: 2025-08-12_
 - 2026-12-13T21:06:18+00:00: Fix comfy kitchen attention crash on ace music model. (#18428) - https://github.com/Comfy-Org/ComfyUI/commit/e9046258e6b3b08f4b22e7b1cd6c99dca31b6d69 __auto-added__
 - 2026-12-14T12:36:14+00:00: Update embedded docs to v0.5.20 (#18443) - https://github.com/Comfy-Org/ComfyUI/commit/893424f101fb7ad328aa286b6ac5a57630a5fd5b __auto-added__
 - 2026-12-14T02:19:24+00:00: v1.62.2 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.2 __auto-added__
+- 2026-12-15T02:35:24+00:00: Update workflow templates to v0.11.136 (#18463) - https://github.com/Comfy-Org/ComfyUI/commit/d165b10a4d38dd71a2e3202429fe8ce187b2cfb5 __auto-added__
+- 2026-12-15T02:51:13+00:00: v0.49.1 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1 __auto-added__
+- 2026-12-15T00:26:18+00:00: Ideogram 4.6 open weights are now available in ComfyUI - https://blog.comfy.org/p/ideogram-46-open-weights-are-now __auto-added__
