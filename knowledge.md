@@ -2643,3 +2643,6 @@ _Last updated: 2025-08-12_
 - 2026-12-16T03:41:30+00:00: Update workflow templates to v0.11.138 (#18479) - https://github.com/Comfy-Org/ComfyUI/commit/d01a94788a03b30ee1772a764e438686dcdc0408 __auto-added__
 - 2026-12-15T23:35:24+00:00: v1.62.3 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.3 __auto-added__
 - 2026-12-16T16:58:48+00:00: [Partner Nodes] feat(ByteDance): add Seed3D 3.0 nodes (#18504) - https://github.com/Comfy-Org/ComfyUI/commit/4cd0211e433881c7b939b136c1286b103988e991 __auto-added__
+- 2026-12-16T21:02:10+00:00: Set cudnn attention as the priority for SM90 and SM10X on windows. (#… - https://github.com/Comfy-Org/ComfyUI/commit/de699d5f3fe0152b516a6542982941bd95267da8 __auto-added__
+- 2026-12-16T19:29:14+00:00: v0.49.2 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2 __auto-added__
+- 2026-12-16T20:19:16+00:00: Comfy Tatami: Open-weight PBR Material Estimation, Free for Commercial Use - https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material __auto-added__
