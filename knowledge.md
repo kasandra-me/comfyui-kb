@@ -2640,3 +2640,5 @@ _Last updated: 2025-08-12_
 - 2026-12-15T02:35:24+00:00: Update workflow templates to v0.11.136 (#18463) - https://github.com/Comfy-Org/ComfyUI/commit/d165b10a4d38dd71a2e3202429fe8ce187b2cfb5 __auto-added__
 - 2026-12-15T02:51:13+00:00: v0.49.1 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1 __auto-added__
 - 2026-12-15T00:26:18+00:00: Ideogram 4.6 open weights are now available in ComfyUI - https://blog.comfy.org/p/ideogram-46-open-weights-are-now __auto-added__
+- 2026-12-16T03:41:30+00:00: Update workflow templates to v0.11.138 (#18479) - https://github.com/Comfy-Org/ComfyUI/commit/d01a94788a03b30ee1772a764e438686dcdc0408 __auto-added__
+- 2026-12-15T23:35:24+00:00: v1.62.3 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.3 __auto-added__
