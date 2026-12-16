@@ -2642,3 +2642,4 @@ _Last updated: 2025-08-12_
 - 2026-12-15T00:26:18+00:00: Ideogram 4.6 open weights are now available in ComfyUI - https://blog.comfy.org/p/ideogram-46-open-weights-are-now __auto-added__
 - 2026-12-16T03:41:30+00:00: Update workflow templates to v0.11.138 (#18479) - https://github.com/Comfy-Org/ComfyUI/commit/d01a94788a03b30ee1772a764e438686dcdc0408 __auto-added__
 - 2026-12-15T23:35:24+00:00: v1.62.3 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.3 __auto-added__
+- 2026-12-16T16:58:48+00:00: [Partner Nodes] feat(ByteDance): add Seed3D 3.0 nodes (#18504) - https://github.com/Comfy-Org/ComfyUI/commit/4cd0211e433881c7b939b136c1286b103988e991 __auto-added__
