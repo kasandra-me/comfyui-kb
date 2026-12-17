@@ -2646,3 +2646,4 @@ _Last updated: 2025-08-12_
 - 2026-12-16T21:02:10+00:00: Set cudnn attention as the priority for SM90 and SM10X on windows. (#… - https://github.com/Comfy-Org/ComfyUI/commit/de699d5f3fe0152b516a6542982941bd95267da8 __auto-added__
 - 2026-12-16T19:29:14+00:00: v0.49.2 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2 __auto-added__
 - 2026-12-16T20:19:16+00:00: Comfy Tatami: Open-weight PBR Material Estimation, Free for Commercial Use - https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material __auto-added__
+- 2026-12-17T10:06:22+00:00: [Partner Nodes] feat(Quiver): add Arrow 2.5 models and Icon Set node … - https://github.com/Comfy-Org/ComfyUI/commit/d54bc8caa78b93b53f1c04a6e807331fa6d2922d __auto-added__
