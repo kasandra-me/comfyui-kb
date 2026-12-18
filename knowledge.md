@@ -2649,3 +2649,5 @@ _Last updated: 2025-08-12_
 - 2026-12-17T10:06:22+00:00: [Partner Nodes] feat(Quiver): add Arrow 2.5 models and Icon Set node … - https://github.com/Comfy-Org/ComfyUI/commit/d54bc8caa78b93b53f1c04a6e807331fa6d2922d __auto-added__
 - 2026-12-17T17:49:58+00:00: [Partner Nodes] feat(Rodin): add Rigging and Smart Low-Poly nodes (#1… - https://github.com/Comfy-Org/ComfyUI/commit/a9d0f809a72b3987c2eb14592d2d8911493578fa __auto-added__
 - 2026-12-18T02:05:47+00:00: Fix issue with last commit. (#18556) - https://github.com/Comfy-Org/ComfyUI/commit/c6350a836ef6d76b9456adc068da868fcbb69a97 __auto-added__
+- 2026-12-18T10:47:05+00:00: [Partner Nodes] chore(Tencent): update Hy3D 3.6 price badges (#18541) - https://github.com/Comfy-Org/ComfyUI/commit/c4af008f71b4fc03ee2c9c168895dc0816355c55 __auto-added__
+- 2026-12-18T07:12:08+00:00: ci-container/v0.0.30 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/ci-container%2Fv0.0.30 __auto-added__
