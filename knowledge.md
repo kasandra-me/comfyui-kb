@@ -2651,3 +2651,5 @@ _Last updated: 2025-08-12_
 - 2026-12-18T02:05:47+00:00: Fix issue with last commit. (#18556) - https://github.com/Comfy-Org/ComfyUI/commit/c6350a836ef6d76b9456adc068da868fcbb69a97 __auto-added__
 - 2026-12-18T10:47:05+00:00: [Partner Nodes] chore(Tencent): update Hy3D 3.6 price badges (#18541) - https://github.com/Comfy-Org/ComfyUI/commit/c4af008f71b4fc03ee2c9c168895dc0816355c55 __auto-added__
 - 2026-12-18T07:12:08+00:00: ci-container/v0.0.30 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/ci-container%2Fv0.0.30 __auto-added__
+- 2026-12-18T19:05:48+00:00: [Partner Nodes] feat(OpenAI): move nodes to Comfy Router (#18552) - https://github.com/Comfy-Org/ComfyUI/commit/f87f531462dd4dab331ee3ae66eeae4e21b73cd1 __auto-added__
+- 2026-12-18T19:03:43+00:00: v0.49.3 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3 __auto-added__
