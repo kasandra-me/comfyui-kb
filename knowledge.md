@@ -2653,3 +2653,5 @@ _Last updated: 2025-08-12_
 - 2026-12-18T07:12:08+00:00: ci-container/v0.0.30 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/ci-container%2Fv0.0.30 __auto-added__
 - 2026-12-18T19:05:48+00:00: [Partner Nodes] feat(OpenAI): move nodes to Comfy Router (#18552) - https://github.com/Comfy-Org/ComfyUI/commit/f87f531462dd4dab331ee3ae66eeae4e21b73cd1 __auto-added__
 - 2026-12-18T19:03:43+00:00: v0.49.3 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3 __auto-added__
+- 2026-12-18T22:17:11+00:00: Batch a whole tile row per decoder call for MiniMax H3 stills (#18572) - https://github.com/Comfy-Org/ComfyUI/commit/677c36e228969ff3bb537731f0bda10aad67c355 __auto-added__
+- 2026-12-18T22:38:48+00:00: Turbocharge creation on Comfy Cloud with concurrent runs - https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud __auto-added__
