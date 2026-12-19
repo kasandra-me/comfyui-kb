@@ -2655,3 +2655,4 @@ _Last updated: 2025-08-12_
 - 2026-12-18T19:03:43+00:00: v0.49.3 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3 __auto-added__
 - 2026-12-18T22:17:11+00:00: Batch a whole tile row per decoder call for MiniMax H3 stills (#18572) - https://github.com/Comfy-Org/ComfyUI/commit/677c36e228969ff3bb537731f0bda10aad67c355 __auto-added__
 - 2026-12-18T22:38:48+00:00: Turbocharge creation on Comfy Cloud with concurrent runs - https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud __auto-added__
+- 2026-12-19T02:20:40+00:00: Fix lora training issues on some models. (#18576) - https://github.com/Comfy-Org/ComfyUI/commit/3345662d7ab15b79fad722a618152b8d3d4dc7a7 __auto-added__
