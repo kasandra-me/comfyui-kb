@@ -2660,3 +2660,5 @@ _Last updated: 2025-08-12_
 - 2026-12-20T00:59:54+00:00: Fallback to conv2d if possible. It's faster on AMD and some Nvidia GP… - https://github.com/Comfy-Org/ComfyUI/commit/3c786618c44d24ee483cc5a5ca9f943e10a8ee3a __auto-added__
 - 2026-12-21T02:02:05+00:00: Speedup unit tests. (#18609) - https://github.com/Comfy-Org/ComfyUI/commit/12bf1e33532edacf827724735dc40bfe3d306632 __auto-added__
 - 2026-12-21T09:33:50+00:00: [Partner Nodes] feat(Meta): add Muse Video 2 nodes and Muse Image 2 (… - https://github.com/Comfy-Org/ComfyUI/commit/7a2fcaf028d3cd1a87e91d1d3832c3704b762ed5 __auto-added__
+- 2026-12-21T17:01:36+00:00: [Partner Nodes] feat(Gemini-LLM): add Gemini Helium to the Gemini tex… - https://github.com/Comfy-Org/ComfyUI/commit/2fc215745ef863d513117bf581df75c3a3053106 __auto-added__
+- 2026-12-21T17:40:44+00:00: We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph - https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in __auto-added__
