@@ -2659,3 +2659,4 @@ _Last updated: 2025-08-12_
 - 2026-12-19T23:23:50+00:00: bump manager version to 4.7 (#18592) - https://github.com/Comfy-Org/ComfyUI/commit/aedb322f9891a5360c6bbca79790f03b40c0b40f __auto-added__
 - 2026-12-20T00:59:54+00:00: Fallback to conv2d if possible. It's faster on AMD and some Nvidia GP… - https://github.com/Comfy-Org/ComfyUI/commit/3c786618c44d24ee483cc5a5ca9f943e10a8ee3a __auto-added__
 - 2026-12-21T02:02:05+00:00: Speedup unit tests. (#18609) - https://github.com/Comfy-Org/ComfyUI/commit/12bf1e33532edacf827724735dc40bfe3d306632 __auto-added__
+- 2026-12-21T09:33:50+00:00: [Partner Nodes] feat(Meta): add Muse Video 2 nodes and Muse Image 2 (… - https://github.com/Comfy-Org/ComfyUI/commit/7a2fcaf028d3cd1a87e91d1d3832c3704b762ed5 __auto-added__
