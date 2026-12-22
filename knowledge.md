@@ -2666,3 +2666,5 @@ _Last updated: 2025-08-12_
 - 2026-12-21T21:23:24+00:00: v1.63.0 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.63.0 __auto-added__
 - 2026-12-22T07:46:36+00:00: Update comfy-kitchen version to 0.2.45 (#18635) - https://github.com/Comfy-Org/ComfyUI/commit/b1ad8eef27e0f997dafdf89c967608c42bb826ab __auto-added__
 - 2026-12-22T11:09:38+00:00: feat: Add ForecastCache (#18626) - https://github.com/Comfy-Org/ComfyUI/commit/dd235f0d0f3b43079258702d99e97f6ceba9f1d9 __auto-added__
+- 2026-12-22T20:09:13+00:00: ComfyUI v0.50.0 - https://github.com/Comfy-Org/ComfyUI/commit/908b255d84823bcd8449ce149bdd1ef3706a6490 __auto-added__
+- 2026-12-22T19:46:30+00:00: Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5 - https://blog.comfy.org/p/build-highly-detailed-worlds-with __auto-added__
