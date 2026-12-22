@@ -2665,3 +2665,4 @@ _Last updated: 2025-08-12_
 - 2026-12-21T23:39:56+00:00: [Partner Nodes] feat(Topaz): add Starlight 2.7 and Hyperion 3 models … - https://github.com/Comfy-Org/ComfyUI/commit/ae9140a429035ad1b260f321943ae4a1bb08aba6 __auto-added__
 - 2026-12-21T21:23:24+00:00: v1.63.0 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.63.0 __auto-added__
 - 2026-12-22T07:46:36+00:00: Update comfy-kitchen version to 0.2.45 (#18635) - https://github.com/Comfy-Org/ComfyUI/commit/b1ad8eef27e0f997dafdf89c967608c42bb826ab __auto-added__
+- 2026-12-22T11:09:38+00:00: feat: Add ForecastCache (#18626) - https://github.com/Comfy-Org/ComfyUI/commit/dd235f0d0f3b43079258702d99e97f6ceba9f1d9 __auto-added__
