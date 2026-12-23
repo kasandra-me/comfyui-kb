@@ -2669,3 +2669,5 @@ _Last updated: 2025-08-12_
 - 2026-12-22T20:09:13+00:00: ComfyUI v0.50.0 - https://github.com/Comfy-Org/ComfyUI/commit/908b255d84823bcd8449ce149bdd1ef3706a6490 __auto-added__
 - 2026-12-22T19:46:30+00:00: Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5 - https://blog.comfy.org/p/build-highly-detailed-worlds-with __auto-added__
 - 2026-12-23T11:50:09+00:00: Register asset management feature flags (#18343) - https://github.com/Comfy-Org/ComfyUI/commit/a115f14c9b02efc525a7bcff50909d4993256a23 __auto-added__
+- 2026-12-23T15:31:04+00:00: [Partner Nodes] feat(BFL): update Flux Video Upscale to V2 (#18647) - https://github.com/Comfy-Org/ComfyUI/commit/0044fea85e9e7d1bfadddbcae4140d52c21fbdcc __auto-added__
+- 2026-12-22T20:09:13+00:00: v0.50.0 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0 __auto-added__
