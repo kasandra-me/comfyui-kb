@@ -2672,3 +2672,4 @@ _Last updated: 2025-08-12_
 - 2026-12-23T15:31:04+00:00: [Partner Nodes] feat(BFL): update Flux Video Upscale to V2 (#18647) - https://github.com/Comfy-Org/ComfyUI/commit/0044fea85e9e7d1bfadddbcae4140d52c21fbdcc __auto-added__
 - 2026-12-22T20:09:13+00:00: v0.50.0 - https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0 __auto-added__
 - 2026-12-24T00:09:51+00:00: [Partner Nodes] feat(ByteDance): add 480p to Seedance 2.6 Flash (#18659) - https://github.com/Comfy-Org/ComfyUI/commit/d4cc7afb428f4ccb51ba8392c7e107e53a308e72 __auto-added__
+- 2026-12-24T01:53:51+00:00: feat: Support SDForcer (CORE-824) (#18610) - https://github.com/Comfy-Org/ComfyUI/commit/25c0ed2844592eb4cf4a49513dd3822c0d4991e5 __auto-added__
