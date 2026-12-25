@@ -2674,3 +2674,4 @@ _Last updated: 2025-08-12_
 - 2026-12-24T00:09:51+00:00: [Partner Nodes] feat(ByteDance): add 480p to Seedance 2.6 Flash (#18659) - https://github.com/Comfy-Org/ComfyUI/commit/d4cc7afb428f4ccb51ba8392c7e107e53a308e72 __auto-added__
 - 2026-12-24T01:53:51+00:00: feat: Support SDForcer (CORE-824) (#18610) - https://github.com/Comfy-Org/ComfyUI/commit/25c0ed2844592eb4cf4a49513dd3822c0d4991e5 __auto-added__
 - 2026-12-24T14:02:47+00:00: perf(assets): skip the total count when include_total=false (#18344) - https://github.com/Comfy-Org/ComfyUI/commit/934c2c68a64adcc0e4b7dce23a1fb3f203704556 __auto-added__
+- 2026-12-24T21:15:33+00:00: Update readme with some new models. (#18673) - https://github.com/Comfy-Org/ComfyUI/commit/f9d2c1082613bce3cbf0c41a8285bc6a91a9f9a6 __auto-added__
