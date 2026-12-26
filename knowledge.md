@@ -2677,3 +2677,4 @@ _Last updated: 2025-08-12_
 - 2026-12-24T21:15:33+00:00: Update readme with some new models. (#18673) - https://github.com/Comfy-Org/ComfyUI/commit/f9d2c1082613bce3cbf0c41a8285bc6a91a9f9a6 __auto-added__
 - 2026-12-25T07:59:19+00:00: [Partner Nodes] fix: poll Topaz, HitPaw and HappyWan videos for 4h (#… - https://github.com/Comfy-Org/ComfyUI/commit/9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935 __auto-added__
 - 2026-12-25T18:41:44+00:00: Add RAVU as one of the standard upscaling methods. (#18674) - https://github.com/Comfy-Org/ComfyUI/commit/42fcf290e59d10fc02f0ffeda9a2be8232402b88 __auto-added__
+- 2026-12-26T17:11:05+00:00: v1.62.4 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.4 __auto-added__
