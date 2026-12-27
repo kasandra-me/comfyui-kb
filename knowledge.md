@@ -2678,3 +2678,4 @@ _Last updated: 2025-08-12_
 - 2026-12-25T07:59:19+00:00: [Partner Nodes] fix: poll Topaz, HitPaw and HappyWan videos for 4h (#… - https://github.com/Comfy-Org/ComfyUI/commit/9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935 __auto-added__
 - 2026-12-25T18:41:44+00:00: Add RAVU as one of the standard upscaling methods. (#18674) - https://github.com/Comfy-Org/ComfyUI/commit/42fcf290e59d10fc02f0ffeda9a2be8232402b88 __auto-added__
 - 2026-12-26T17:11:05+00:00: v1.62.4 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.4 __auto-added__
+- 🔥 2026-12-27T00:11:51+00:00: Switch lanczos to use pytorch code when present instead of pillow. (#… - https://github.com/Comfy-Org/ComfyUI/commit/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed __priority-auto-added__
