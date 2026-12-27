@@ -2679,3 +2679,4 @@ _Last updated: 2025-08-12_
 - 2026-12-25T18:41:44+00:00: Add RAVU as one of the standard upscaling methods. (#18674) - https://github.com/Comfy-Org/ComfyUI/commit/42fcf290e59d10fc02f0ffeda9a2be8232402b88 __auto-added__
 - 2026-12-26T17:11:05+00:00: v1.62.4 - https://github.com/Comfy-Org/ComfyUI_frontend/releases/tag/v1.62.4 __auto-added__
 - 🔥 2026-12-27T00:11:51+00:00: Switch lanczos to use pytorch code when present instead of pillow. (#… - https://github.com/Comfy-Org/ComfyUI/commit/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed __priority-auto-added__
+- 2026-12-27T17:46:42+00:00: Bump comfyui-frontend-package to 1.62.4 (#18692) - https://github.com/Comfy-Org/ComfyUI/commit/798b234e81e0ef4de497c88937c9bacc536d6986 __auto-added__
