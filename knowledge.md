@@ -2683,3 +2683,4 @@ _Last updated: 2025-08-12_
 - 2026-12-28T01:34:51+00:00: Make ImageFlip work with masks. (#18708) - https://github.com/Comfy-Org/ComfyUI/commit/b893c8950700d42762c6ce08dbd7acf659a384be __auto-added__
 - 2026-12-28T09:35:56+00:00: [Partner Nodes] fix(Tencent): return GLB from Hy3D 3D Part and add Po… - https://github.com/Comfy-Org/ComfyUI/commit/f0c5e28f8d8e083bff003c144175964b94e40eaf __auto-added__
 - 2026-12-28T20:04:46+00:00: Make GetImageSize work with images and masks. (#18719) - https://github.com/Comfy-Org/ComfyUI/commit/cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733 __auto-added__
+- 2026-12-29T20:35:18+00:00: Make Morphology node work on masks. (#18748) - https://github.com/Comfy-Org/ComfyUI/commit/b1236404b5548be324833da7504bf4152eface82 __auto-added__
