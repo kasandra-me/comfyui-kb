@@ -2682,3 +2682,4 @@ _Last updated: 2025-08-12_
 - 2026-12-27T17:46:42+00:00: Bump comfyui-frontend-package to 1.62.4 (#18692) - https://github.com/Comfy-Org/ComfyUI/commit/798b234e81e0ef4de497c88937c9bacc536d6986 __auto-added__
 - 2026-12-28T01:34:51+00:00: Make ImageFlip work with masks. (#18708) - https://github.com/Comfy-Org/ComfyUI/commit/b893c8950700d42762c6ce08dbd7acf659a384be __auto-added__
 - 2026-12-28T09:35:56+00:00: [Partner Nodes] fix(Tencent): return GLB from Hy3D 3D Part and add Po… - https://github.com/Comfy-Org/ComfyUI/commit/f0c5e28f8d8e083bff003c144175964b94e40eaf __auto-added__
+- 2026-12-28T20:04:46+00:00: Make GetImageSize work with images and masks. (#18719) - https://github.com/Comfy-Org/ComfyUI/commit/cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733 __auto-added__
