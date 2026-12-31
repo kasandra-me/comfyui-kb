@@ -2685,3 +2685,4 @@ _Last updated: 2025-08-12_
 - 2026-12-28T20:04:46+00:00: Make GetImageSize work with images and masks. (#18719) - https://github.com/Comfy-Org/ComfyUI/commit/cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733 __auto-added__
 - 2026-12-29T20:35:18+00:00: Make Morphology node work on masks. (#18748) - https://github.com/Comfy-Org/ComfyUI/commit/b1236404b5548be324833da7504bf4152eface82 __auto-added__
 - 2026-12-30T22:52:31+00:00: Make ImageInvert work with masks. (#18777) - https://github.com/Comfy-Org/ComfyUI/commit/efec4b05cdedf766eaa4cb76135dc22fc35a6a48 __auto-added__
+- 🔥 2026-12-31T09:47:44+00:00: Update PyTorch installation commands for CUDA and ROCm (#18784) - https://github.com/Comfy-Org/ComfyUI/commit/507b58302b1a4c466d64be50aca5173c88c30da6 __priority-auto-added__
